@@ -1,0 +1,79 @@
+{
+ "ok": true,
+ "updated": "@-2400",
+ "count": 7,
+ "pushed": 1,
+ "board_errors": 0,
+ "items": [
+  {
+   "id": "sample-0",
+   "company": "Northwind Labs",
+   "title": "Senior Red Team Operator",
+   "location": "Remote - US",
+   "score": 90,
+   "new": true,
+   "first_seen": "@-7200",
+   "url": "https://jobs.example/0"
+  },
+  {
+   "id": "sample-1",
+   "company": "Contoso Security",
+   "title": "Detection Engineer",
+   "location": "New York, NY",
+   "score": 84,
+   "new": true,
+   "first_seen": "@-9000",
+   "url": "https://jobs.example/1"
+  },
+  {
+   "id": "sample-2",
+   "company": "Fabrikam",
+   "title": "Offensive Security Engineer",
+   "location": "Remote",
+   "score": 78,
+   "new": false,
+   "first_seen": "@-90000",
+   "url": "https://jobs.example/2"
+  },
+  {
+   "id": "sample-3",
+   "company": "Tailspin",
+   "title": "Purple Team Lead",
+   "location": "Boston, MA (hybrid)",
+   "score": 72,
+   "new": false,
+   "first_seen": "@-180000",
+   "url": "https://jobs.example/3"
+  },
+  {
+   "id": "sample-4",
+   "company": "Wingtip",
+   "title": "Security Engineer, Splunk",
+   "location": "Remote - US",
+   "score": 66,
+   "new": false,
+   "first_seen": "@-200000",
+   "url": "https://jobs.example/4"
+  },
+  {
+   "id": "sample-5",
+   "company": "Litware",
+   "title": "Threat Hunter",
+   "location": "Austin, TX",
+   "score": 58,
+   "new": false,
+   "first_seen": "@-300000",
+   "url": "https://jobs.example/5"
+  },
+  {
+   "id": "sample-6",
+   "company": "Adatum",
+   "title": "Application Security Engineer",
+   "location": "Remote",
+   "score": 44,
+   "new": false,
+   "first_seen": "@-400000",
+   "url": "https://jobs.example/6"
+  }
+ ]
+}

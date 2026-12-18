@@ -1,0 +1,45 @@
+{
+ "ok": true,
+ "updated": "@-19500",
+ "date": "2026-12-12",
+ "opener": "Two exploited bugs touch your stack today; everything in the lab is healthy and a new red-team role was posted overnight.",
+ "tts": "Good morning. 5 newly exploited vulnerabilities, 2 touch your stack. 1 calendar events today. 2 new job matches. 1 important emails. It is 41 degrees, overcast.",
+ "sections": [
+  {
+   "title": "Exploited vulnerabilities",
+   "items": [
+    "CVE-2026-31337 Ivanti Connect Secure (score 98; watchlist, EPSS 0.93)",
+    "CVE-2026-20418 Proxmox Virtual Environment (score 78; home-lab, EPSS 0.41)",
+    "CVE-2026-28811 Fortinet FortiOS (score 92; watchlist, EPSS 0.88)"
+   ]
+  },
+  {
+   "title": "Calendar",
+   "items": [
+    "10:00 Standup",
+    "14:00 Dentist"
+   ]
+  },
+  {
+   "title": "Job matches",
+   "items": [
+    "90 Senior Red Team Operator at Northwind Labs",
+    "84 Detection Engineer at Contoso Security"
+   ]
+  },
+  {
+   "title": "Mail that needs you",
+   "items": [
+    "Pick a time for the technical screen on Thursday (Jane, Northwind Labs)",
+    "Cancel the trial or pay from now on (StreamBox, 22 Dec)"
+   ]
+  },
+  {
+   "title": "Lab status",
+   "items": [
+    "24/25 services up; down: Scrutiny",
+    "Last good backup 6 h ago"
+   ]
+  }
+ ]
+}

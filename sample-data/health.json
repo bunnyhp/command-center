@@ -1,0 +1,233 @@
+{
+ "ok": true,
+ "updated": "@-60",
+ "services": [
+  {
+   "id": "command-center",
+   "name": "Command Center",
+   "group": "Core",
+   "ok": true,
+   "ms": 47,
+   "status": 200,
+   "url": "https://apps.example.ts.net/command-center"
+  },
+  {
+   "id": "ntfy",
+   "name": "ntfy",
+   "group": "Core",
+   "ok": true,
+   "ms": 33,
+   "status": 200,
+   "url": "https://apps.example.ts.net/ntfy"
+  },
+  {
+   "id": "n8n",
+   "name": "n8n",
+   "group": "Core",
+   "ok": true,
+   "ms": 130,
+   "status": 200,
+   "url": "https://apps.example.ts.net/n8n"
+  },
+  {
+   "id": "postgres",
+   "name": "Postgres",
+   "group": "Core",
+   "ok": true,
+   "ms": 19,
+   "status": 200,
+   "url": "https://apps.example.ts.net/postgres"
+  },
+  {
+   "id": "dockge",
+   "name": "Dockge",
+   "group": "Core",
+   "ok": true,
+   "ms": 59,
+   "status": 200,
+   "url": "https://apps.example.ts.net/dockge"
+  },
+  {
+   "id": "miniflux",
+   "name": "Miniflux",
+   "group": "Intel",
+   "ok": true,
+   "ms": 77,
+   "status": 200,
+   "url": "https://apps.example.ts.net/miniflux"
+  },
+  {
+   "id": "rsshub",
+   "name": "RSSHub",
+   "group": "Intel",
+   "ok": true,
+   "ms": 37,
+   "status": 200,
+   "url": "https://apps.example.ts.net/rsshub"
+  },
+  {
+   "id": "changedetection",
+   "name": "changedetection",
+   "group": "Intel",
+   "ok": true,
+   "ms": 67,
+   "status": 200,
+   "url": "https://apps.example.ts.net/changedetection"
+  },
+  {
+   "id": "paperless",
+   "name": "Paperless",
+   "group": "Life",
+   "ok": true,
+   "ms": 105,
+   "status": 200,
+   "url": "https://apps.example.ts.net/paperless"
+  },
+  {
+   "id": "vikunja",
+   "name": "Vikunja",
+   "group": "Life",
+   "ok": true,
+   "ms": 104,
+   "status": 200,
+   "url": "https://apps.example.ts.net/vikunja"
+  },
+  {
+   "id": "actual-budget",
+   "name": "Actual Budget",
+   "group": "Life",
+   "ok": true,
+   "ms": 131,
+   "status": 200,
+   "url": "https://apps.example.ts.net/actual-budget"
+  },
+  {
+   "id": "jellyfin",
+   "name": "Jellyfin",
+   "group": "Media",
+   "ok": true,
+   "ms": 24,
+   "status": 200,
+   "url": "https://laptop.example.ts.net/jellyfin"
+  },
+  {
+   "id": "immich",
+   "name": "Immich",
+   "group": "Media",
+   "ok": true,
+   "ms": 46,
+   "status": 200,
+   "url": "https://laptop.example.ts.net/immich"
+  },
+  {
+   "id": "home-assistant",
+   "name": "Home Assistant",
+   "group": "Home",
+   "ok": true,
+   "ms": 118,
+   "status": 200,
+   "url": "https://apps.example.ts.net/home-assistant"
+  },
+  {
+   "id": "adguard-(pi)",
+   "name": "AdGuard (Pi)",
+   "group": "Network",
+   "ok": true,
+   "ms": 106,
+   "status": 200,
+   "url": "https://pi.example.ts.net/adguard-(pi)"
+  },
+  {
+   "id": "uptime-kuma",
+   "name": "Uptime Kuma",
+   "group": "Network",
+   "ok": true,
+   "ms": 75,
+   "status": 200,
+   "url": "https://pi.example.ts.net/uptime-kuma"
+  },
+  {
+   "id": "netalertx",
+   "name": "NetAlertX",
+   "group": "Network",
+   "ok": true,
+   "ms": 39,
+   "status": 200,
+   "url": "https://pi.example.ts.net/netalertx"
+  },
+  {
+   "id": "beszel",
+   "name": "Beszel",
+   "group": "Monitoring",
+   "ok": true,
+   "ms": 114,
+   "status": 200,
+   "url": "https://apps.example.ts.net/beszel"
+  },
+  {
+   "id": "dozzle",
+   "name": "Dozzle",
+   "group": "Monitoring",
+   "ok": true,
+   "ms": 75,
+   "status": 200,
+   "url": "https://apps.example.ts.net/dozzle"
+  },
+  {
+   "id": "scrutiny",
+   "name": "Scrutiny",
+   "group": "Monitoring",
+   "ok": false,
+   "ms": null,
+   "status": "ConnectionRefusedError",
+   "url": "https://apps.example.ts.net/scrutiny"
+  },
+  {
+   "id": "diun",
+   "name": "Diun",
+   "group": "Monitoring",
+   "ok": true,
+   "ms": 110,
+   "status": 200,
+   "url": "https://apps.example.ts.net/diun"
+  },
+  {
+   "id": "open-webui",
+   "name": "Open WebUI",
+   "group": "AI",
+   "ok": true,
+   "ms": 95,
+   "status": 200,
+   "url": "https://laptop.example.ts.net/open-webui"
+  },
+  {
+   "id": "ollama-(laptop)",
+   "name": "Ollama (laptop)",
+   "group": "AI",
+   "ok": true,
+   "ms": 101,
+   "status": 200,
+   "url": "https://laptop.example.ts.net/ollama-(laptop)"
+  },
+  {
+   "id": "wazuh",
+   "name": "Wazuh",
+   "group": "Security",
+   "ok": true,
+   "ms": 63,
+   "status": 200,
+   "url": "https://apps.example.ts.net/wazuh"
+  },
+  {
+   "id": "backrest",
+   "name": "Backrest",
+   "group": "Backup",
+   "ok": true,
+   "ms": 42,
+   "status": 200,
+   "url": "https://apps.example.ts.net/backrest"
+  }
+ ],
+ "up": 24,
+ "total": 25
+}

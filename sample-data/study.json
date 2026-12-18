@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "updated": "@-20000",
+ "day": "2026-12-12",
+ "cve": "CVE-2026-1001",
+ "title": "Edge device beacon after login bypass",
+ "what": "Attackers skip the login page of a VPN gateway and place a small web page that gives them commands. They then call home over HTTPS at fixed times.",
+ "fix": "Install version 22.8 or close the management page to the internet.",
+ "search": "index=homelab_net sourcetype=zeek:conn service=ssl\n| bin _time span=10m\n| stats dc(_time) as slots avg(orig_bytes) as size by id.orig_h, id.resp_h\n| where slots>100 AND size<800\n| sort - slots",
+ "means": "A match is a device that calls one address at fixed times; a phone that keeps a chat open looks the same.",
+ "question": "How do you find beaconing when all traffic is encrypted?",
+ "answer": "I look at time and size instead of content: equal gaps, equal small sizes, few resets. Then I check the certificate, the JA3 hash and how new the domain is.",
+ "sources": [
+  {
+   "title": "cisa.gov",
+   "url": "https://www.cisa.gov"
+  },
+  {
+   "title": "example.com",
+   "url": "https://example.com"
+  }
+ ],
+ "hits": 0
+}

@@ -1,0 +1,752 @@
+{
+ "ok": true,
+ "updated": "@-600",
+ "feeds": 62,
+ "failed": 2,
+ "failed_names": [
+  "Example A",
+  "Example B"
+ ],
+ "lanes": {
+  "cyber": [
+   {
+    "id": "2ef200000001",
+    "title": "Maximum-severity flaw in Acme firewalls is under attack",
+    "link": "https://news.example/1",
+    "summary": "The maker has a fix. Attackers take over the VPN page of the firewall without a password.",
+    "published": "@-5400",
+    "score": 100,
+    "why": [
+     "4 sources",
+     "attacked now",
+     "your list",
+     "severe"
+    ],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/1/0"
+     },
+     {
+      "name": "Example Labs",
+      "link": "https://news.example/1/1"
+     },
+     {
+      "name": "CISA",
+      "link": "https://news.example/1/2"
+     },
+     {
+      "name": "Example Daily",
+      "link": "https://news.example/1/3"
+     }
+    ]
+   },
+   {
+    "id": "4de100000002",
+    "title": "Acme Mail servers attacked through a new hole",
+    "link": "https://news.example/2",
+    "summary": "",
+    "published": "@-14000",
+    "score": 80,
+    "why": [
+     "2 sources",
+     "attacked now",
+     "severe"
+    ],
+    "sources": [
+     {
+      "name": "Example Daily",
+      "link": "https://news.example/2/0"
+     },
+     {
+      "name": "CISA",
+      "link": "https://news.example/2/1"
+     }
+    ]
+   },
+   {
+    "id": "6cd000000003",
+    "title": "Ransomware crew leaks data of a hospital network",
+    "link": "https://news.example/3",
+    "summary": "",
+    "published": "@-30000",
+    "score": 20,
+    "why": [
+     "breach"
+    ],
+    "sources": [
+     {
+      "name": "The Example",
+      "link": "https://news.example/3/0"
+     }
+    ]
+   },
+   {
+    "id": "8bbf00000004",
+    "title": "Example Photos fixes a sign-in bypass",
+    "link": "https://news.example/4",
+    "summary": "Version 2.4.1 closes it.",
+    "published": "@-70000",
+    "score": 45,
+    "why": [
+     "in your lab",
+     "severe"
+    ],
+    "sources": [
+     {
+      "name": "oss-example",
+      "link": "https://news.example/4/0"
+     }
+    ]
+   },
+   {
+    "id": "aaae00000005",
+    "title": "Sample security story 5",
+    "link": "https://news.example/5",
+    "summary": "",
+    "published": "@-80000",
+    "score": 15,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/5/0"
+     }
+    ]
+   },
+   {
+    "id": "c99d00000006",
+    "title": "Sample security story 6",
+    "link": "https://news.example/6",
+    "summary": "",
+    "published": "@-92000",
+    "score": 16,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/6/0"
+     }
+    ]
+   },
+   {
+    "id": "e88c00000007",
+    "title": "Sample security story 7",
+    "link": "https://news.example/7",
+    "summary": "",
+    "published": "@-104000",
+    "score": 17,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/7/0"
+     }
+    ]
+   },
+   {
+    "id": "077b00000008",
+    "title": "Sample security story 8",
+    "link": "https://news.example/8",
+    "summary": "",
+    "published": "@-116000",
+    "score": 18,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/8/0"
+     }
+    ]
+   },
+   {
+    "id": "266a00000009",
+    "title": "Sample security story 9",
+    "link": "https://news.example/9",
+    "summary": "",
+    "published": "@-128000",
+    "score": 19,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/9/0"
+     }
+    ]
+   },
+   {
+    "id": "45590000000a",
+    "title": "Sample security story 10",
+    "link": "https://news.example/10",
+    "summary": "",
+    "published": "@-140000",
+    "score": 20,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/10/0"
+     }
+    ]
+   },
+   {
+    "id": "64480000000b",
+    "title": "Sample security story 11",
+    "link": "https://news.example/11",
+    "summary": "",
+    "published": "@-152000",
+    "score": 21,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/11/0"
+     }
+    ]
+   },
+   {
+    "id": "83370000000c",
+    "title": "Sample security story 12",
+    "link": "https://news.example/12",
+    "summary": "",
+    "published": "@-164000",
+    "score": 22,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/12/0"
+     }
+    ]
+   },
+   {
+    "id": "a2260000000d",
+    "title": "Sample security story 13",
+    "link": "https://news.example/13",
+    "summary": "",
+    "published": "@-176000",
+    "score": 23,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/13/0"
+     }
+    ]
+   },
+   {
+    "id": "c1150000000e",
+    "title": "Sample security story 14",
+    "link": "https://news.example/14",
+    "summary": "",
+    "published": "@-188000",
+    "score": 24,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/14/0"
+     }
+    ]
+   },
+   {
+    "id": "e0040000000f",
+    "title": "Sample security story 15",
+    "link": "https://news.example/15",
+    "summary": "",
+    "published": "@-200000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/15/0"
+     }
+    ]
+   },
+   {
+    "id": "fef300000010",
+    "title": "Sample security story 16",
+    "link": "https://news.example/16",
+    "summary": "",
+    "published": "@-212000",
+    "score": 26,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/16/0"
+     }
+    ]
+   },
+   {
+    "id": "1de200000011",
+    "title": "Sample security story 17",
+    "link": "https://news.example/17",
+    "summary": "",
+    "published": "@-224000",
+    "score": 27,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/17/0"
+     }
+    ]
+   },
+   {
+    "id": "3cd100000012",
+    "title": "Sample security story 18",
+    "link": "https://news.example/18",
+    "summary": "",
+    "published": "@-236000",
+    "score": 28,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/18/0"
+     }
+    ]
+   },
+   {
+    "id": "5bc000000013",
+    "title": "Sample security story 19",
+    "link": "https://news.example/19",
+    "summary": "",
+    "published": "@-248000",
+    "score": 29,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/19/0"
+     }
+    ]
+   }
+  ],
+  "ai": [
+   {
+    "id": "b0050000001e",
+    "title": "Example AI releases Sample 5, a model that runs on a laptop",
+    "link": "https://news.example/30",
+    "summary": "8 GB of memory is enough.",
+    "published": "@-2400",
+    "score": 65,
+    "why": [
+     "2 sources",
+     "official"
+    ],
+    "sources": [
+     {
+      "name": "Example AI",
+      "link": "https://news.example/30/0"
+     },
+     {
+      "name": "Example News",
+      "link": "https://news.example/30/1"
+     }
+    ]
+   },
+   {
+    "id": "cef40000001f",
+    "title": "Sample AI story 31",
+    "link": "https://news.example/31",
+    "summary": "",
+    "published": "@-24000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/31/0"
+     }
+    ]
+   },
+   {
+    "id": "ede300000020",
+    "title": "Sample AI story 32",
+    "link": "https://news.example/32",
+    "summary": "",
+    "published": "@-39000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/32/0"
+     }
+    ]
+   },
+   {
+    "id": "0cd200000021",
+    "title": "Sample AI story 33",
+    "link": "https://news.example/33",
+    "summary": "",
+    "published": "@-54000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/33/0"
+     }
+    ]
+   },
+   {
+    "id": "2bc100000022",
+    "title": "Sample AI story 34",
+    "link": "https://news.example/34",
+    "summary": "",
+    "published": "@-69000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/34/0"
+     }
+    ]
+   },
+   {
+    "id": "4ab000000023",
+    "title": "Sample AI story 35",
+    "link": "https://news.example/35",
+    "summary": "",
+    "published": "@-84000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/35/0"
+     }
+    ]
+   },
+   {
+    "id": "699f00000024",
+    "title": "Sample AI story 36",
+    "link": "https://news.example/36",
+    "summary": "",
+    "published": "@-99000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/36/0"
+     }
+    ]
+   },
+   {
+    "id": "888e00000025",
+    "title": "Sample AI story 37",
+    "link": "https://news.example/37",
+    "summary": "",
+    "published": "@-114000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/37/0"
+     }
+    ]
+   },
+   {
+    "id": "a77d00000026",
+    "title": "Sample AI story 38",
+    "link": "https://news.example/38",
+    "summary": "",
+    "published": "@-129000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/38/0"
+     }
+    ]
+   },
+   {
+    "id": "c66c00000027",
+    "title": "Sample AI story 39",
+    "link": "https://news.example/39",
+    "summary": "",
+    "published": "@-144000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/39/0"
+     }
+    ]
+   },
+   {
+    "id": "e55b00000028",
+    "title": "Sample AI story 40",
+    "link": "https://news.example/40",
+    "summary": "",
+    "published": "@-159000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/40/0"
+     }
+    ]
+   },
+   {
+    "id": "044a00000029",
+    "title": "Sample AI story 41",
+    "link": "https://news.example/41",
+    "summary": "",
+    "published": "@-174000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/41/0"
+     }
+    ]
+   },
+   {
+    "id": "23390000002a",
+    "title": "Sample AI story 42",
+    "link": "https://news.example/42",
+    "summary": "",
+    "published": "@-189000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/42/0"
+     }
+    ]
+   }
+  ],
+  "tools": [
+   {
+    "id": "1ab100000032",
+    "title": "Sample tool 50",
+    "link": "https://news.example/50",
+    "summary": "One line that says what it does.",
+    "published": "@-7000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/50/0"
+     }
+    ]
+   },
+   {
+    "id": "39a000000033",
+    "title": "Sample tool 51",
+    "link": "https://news.example/51",
+    "summary": "One line that says what it does.",
+    "published": "@-26000",
+    "score": 26,
+    "why": [
+     "120 points"
+    ],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/51/0"
+     }
+    ]
+   },
+   {
+    "id": "588f00000034",
+    "title": "Sample tool 52",
+    "link": "https://news.example/52",
+    "summary": "One line that says what it does.",
+    "published": "@-45000",
+    "score": 27,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/52/0"
+     }
+    ]
+   },
+   {
+    "id": "777e00000035",
+    "title": "Sample tool 53",
+    "link": "https://news.example/53",
+    "summary": "One line that says what it does.",
+    "published": "@-64000",
+    "score": 28,
+    "why": [
+     "120 points"
+    ],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/53/0"
+     }
+    ]
+   },
+   {
+    "id": "966d00000036",
+    "title": "Sample tool 54",
+    "link": "https://news.example/54",
+    "summary": "One line that says what it does.",
+    "published": "@-83000",
+    "score": 29,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/54/0"
+     }
+    ]
+   },
+   {
+    "id": "b55c00000037",
+    "title": "Sample tool 55",
+    "link": "https://news.example/55",
+    "summary": "One line that says what it does.",
+    "published": "@-102000",
+    "score": 30,
+    "why": [
+     "120 points"
+    ],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/55/0"
+     }
+    ]
+   },
+   {
+    "id": "d44b00000038",
+    "title": "Sample tool 56",
+    "link": "https://news.example/56",
+    "summary": "One line that says what it does.",
+    "published": "@-121000",
+    "score": 31,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/56/0"
+     }
+    ]
+   },
+   {
+    "id": "f33a00000039",
+    "title": "Sample tool 57",
+    "link": "https://news.example/57",
+    "summary": "One line that says what it does.",
+    "published": "@-140000",
+    "score": 32,
+    "why": [
+     "120 points"
+    ],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/57/0"
+     }
+    ]
+   },
+   {
+    "id": "12290000003a",
+    "title": "Sample tool 58",
+    "link": "https://news.example/58",
+    "summary": "One line that says what it does.",
+    "published": "@-159000",
+    "score": 33,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/58/0"
+     }
+    ]
+   },
+   {
+    "id": "31180000003b",
+    "title": "Sample tool 59",
+    "link": "https://news.example/59",
+    "summary": "One line that says what it does.",
+    "published": "@-178000",
+    "score": 34,
+    "why": [
+     "120 points"
+    ],
+    "sources": [
+     {
+      "name": "Example Hunt",
+      "link": "https://news.example/59/0"
+     }
+    ]
+   }
+  ],
+  "offers": [
+   {
+    "id": "855d00000046",
+    "title": "Example AI gives students six free months",
+    "link": "https://news.example/70",
+    "summary": "With a school e-mail, until the end of January.",
+    "published": "@-4000",
+    "score": 45,
+    "why": [
+     "official"
+    ],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/70/0"
+     }
+    ]
+   },
+   {
+    "id": "a44c00000047",
+    "title": "Free security course by Example Institute",
+    "link": "https://news.example/71",
+    "summary": "",
+    "published": "@-150000",
+    "score": 25,
+    "why": [],
+    "sources": [
+     {
+      "name": "Example News",
+      "link": "https://news.example/71/0"
+     }
+    ]
+   }
+  ]
+ },
+ "always": [
+  {
+   "name": "Example AI for students",
+   "what": "Free for one year",
+   "link": "https://news.example/a",
+   "kind": "ai",
+   "until": "2099-12-31"
+  },
+  {
+   "name": "Example Cloud",
+   "what": "$100 of credit a year",
+   "link": "https://news.example/b",
+   "kind": "tools",
+   "until": ""
+  },
+  {
+   "name": "Example Academy",
+   "what": "Free courses",
+   "link": "https://news.example/c",
+   "kind": "learn",
+   "until": ""
+  }
+ ]
+}

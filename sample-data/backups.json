@@ -1,0 +1,33 @@
+{
+ "ok": true,
+ "updated": "@-1800",
+ "last_ok": "2026-12-12T02:41",
+ "age_h": 6.2,
+ "stale": false,
+ "tasks": [
+  {
+   "time": "2026-12-12T02:40",
+   "status": "OK"
+  },
+  {
+   "time": "2026-12-11T02:41",
+   "status": "OK"
+  },
+  {
+   "time": "2026-12-10T02:42",
+   "status": "OK"
+  },
+  {
+   "time": "2026-12-09T02:43",
+   "status": "WARNINGS: 1"
+  },
+  {
+   "time": "2026-12-08T02:44",
+   "status": "OK"
+  },
+  {
+   "time": "2026-12-07T02:45",
+   "status": "OK"
+  }
+ ]
+}

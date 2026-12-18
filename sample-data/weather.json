@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "updated": "@-600",
+ "now": {
+  "temp": 41.5,
+  "desc": "Overcast",
+  "wind": 7.2,
+  "unit": "F"
+ },
+ "daily": [
+  {
+   "date": "2026-12-12",
+   "hi": 45,
+   "lo": 33,
+   "desc": "Overcast"
+  },
+  {
+   "date": "2026-12-13",
+   "hi": 47,
+   "lo": 35,
+   "desc": "Light rain"
+  },
+  {
+   "date": "2026-12-14",
+   "hi": 39,
+   "lo": 28,
+   "desc": "Snow"
+  },
+  {
+   "date": "2026-12-15",
+   "hi": 36,
+   "lo": 26,
+   "desc": "Partly cloudy"
+  }
+ ]
+}

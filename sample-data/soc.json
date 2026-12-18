@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "updated": "@-240",
+ "link": "https://laptop.example.ts.net:5601",
+ "rows": [
+  {
+   "machine": "pi",
+   "title": "Listened ports status changed",
+   "level": 7,
+   "n": 5,
+   "last": "@-5400",
+   "day": "",
+   "look": true,
+   "means": "A program on the DNS filter opened a new network port.",
+   "next": "Check with ss -tlnp which program listens on it."
+  },
+  {
+   "machine": "apps",
+   "title": "Host-based anomaly detection event",
+   "level": 7,
+   "n": 98,
+   "last": "@-900",
+   "day": "",
+   "look": false,
+   "means": "The scanner does not know files inside a container. This is normal for Docker.",
+   "next": "Nothing"
+  },
+  {
+   "machine": "laptop",
+   "title": "Windows System error event",
+   "level": 5,
+   "n": 1,
+   "last": "@-30000",
+   "day": "",
+   "look": false,
+   "means": "A Windows service took too long to start and was started again.",
+   "next": "Nothing"
+  }
+ ]
+}

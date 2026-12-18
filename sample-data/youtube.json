@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "updated": "@-9000",
+ "channels": 6,
+ "failed": 0,
+ "items": [
+  {
+   "title": "Active Directory attack paths, explained from scratch",
+   "channel": "Red Team Lab",
+   "url": "https://www.youtube.com/watch?v=sample1",
+   "published": "@-18000"
+  },
+  {
+   "title": "Building detections for Kerberoasting in Splunk",
+   "channel": "Blue Notes",
+   "url": "https://www.youtube.com/watch?v=sample2",
+   "published": "@-50000"
+  },
+  {
+   "title": "Homelab tour: Proxmox, Docker and one very small Pi",
+   "channel": "Tiny Rack",
+   "url": "https://www.youtube.com/watch?v=sample3",
+   "published": "@-90000"
+  }
+ ]
+}

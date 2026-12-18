@@ -1,0 +1,65 @@
+{
+ "ok": true,
+ "updated": "@-120",
+ "nodes": [
+  {
+   "name": "pve",
+   "online": true,
+   "cpu": 14.2,
+   "mem": 61.5,
+   "disk": 38.0,
+   "uptime_s": 1296000
+  }
+ ],
+ "running": 6,
+ "guests": [
+  {
+   "vmid": 100,
+   "name": "apps",
+   "type": "lxc",
+   "status": "running",
+   "cpu": 9.5,
+   "mem_mb": 7424
+  },
+  {
+   "vmid": 101,
+   "name": "jellyfin",
+   "type": "lxc",
+   "status": "running",
+   "cpu": 1.2,
+   "mem_mb": 880
+  },
+  {
+   "vmid": 102,
+   "name": "canary",
+   "type": "lxc",
+   "status": "running",
+   "cpu": 0.1,
+   "mem_mb": 96
+  },
+  {
+   "vmid": 200,
+   "name": "haos",
+   "type": "vm",
+   "status": "running",
+   "cpu": 3.4,
+   "mem_mb": 2150
+  },
+  {
+   "vmid": 201,
+   "name": "wazuh",
+   "type": "vm",
+   "status": "running",
+   "cpu": 6.8,
+   "mem_mb": 7800
+  },
+  {
+   "vmid": 300,
+   "name": "ubuntu-template",
+   "type": "vm",
+   "status": "stopped",
+   "cpu": 0,
+   "mem_mb": 0
+  }
+ ]
+}

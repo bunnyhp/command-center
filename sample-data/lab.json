@@ -1,0 +1,11 @@
+{
+  "state": "on",
+  "running": 2,
+  "updated": "@-20",
+  "tools": [
+    {"id": "wazuh", "name": "Wazuh", "what": "Watches your machines for attacks and weak spots", "state": "on", "note": "", "url": "https://laptop.example.ts.net:5601/", "mem": 4},
+    {"id": "iris", "name": "DFIR-IRIS", "what": "Case notebook for incidents", "state": "starting", "note": "", "url": "https://laptop.example.ts.net:8445/", "mem": 1.5},
+    {"id": "misp", "name": "MISP", "what": "Threat intel: bad addresses, domains and files", "state": "off", "note": "needs 2.5 GB, only 1.9 GB is free: stop another app first", "url": "https://laptop.example.ts.net:8444/", "mem": 2.5},
+    {"id": "desktop", "name": "Safe desktop", "what": "Throwaway desktop for take-home tests and odd links", "state": "off", "note": "", "url": "https://laptop.example.ts.net:6901/", "mem": 3}
+  ]
+}

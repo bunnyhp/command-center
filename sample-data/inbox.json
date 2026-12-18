@@ -1,0 +1,159 @@
+{
+ "ok": true,
+ "updated": "@-800",
+ "configured": true,
+ "ai": true,
+ "read": 948,
+ "left": 0,
+ "needs": [
+  {
+   "from": "StreamBox",
+   "subject": "Your trial",
+   "date": "@-40000",
+   "kind": "subscription",
+   "what": "Cancel the trial or pay from now on",
+   "amount": 12.99,
+   "due": "2026-12-22",
+   "url": "https://mail.google.com/mail/u/0/#all/2",
+   "genuine": true
+  }
+ ],
+ "needs_n": 1,
+ "jobs": [
+  {
+   "from": "Jane, Northwind Labs",
+   "subject": "Technical screen",
+   "date": "@-3600",
+   "kind": "interview",
+   "what": "Pick a time for the technical screen on Thursday",
+   "amount": null,
+   "due": null,
+   "url": "https://mail.google.com/mail/u/0/#all/1",
+   "genuine": true,
+   "waits": true
+  },
+  {
+   "subject": "",
+   "date": "@-90000",
+   "kind": "job",
+   "amount": null,
+   "due": null,
+   "url": "https://mail.google.com/mail/u/0/#all/3",
+   "genuine": false,
+   "from": "Talent Partner",
+   "what": "Recruiter asks about a detection engineer role",
+   "waits": true
+  },
+  {
+   "subject": "",
+   "date": "@-200000",
+   "kind": "job",
+   "amount": null,
+   "due": null,
+   "url": "https://mail.google.com/mail/u/0/#all/3",
+   "genuine": true,
+   "from": "Contoso Careers",
+   "what": "Application for security analyst received",
+   "waits": false
+  }
+ ],
+ "coming": [
+  {
+   "from": "StreamBox",
+   "subject": "Your trial",
+   "date": "@-40000",
+   "kind": "subscription",
+   "what": "Cancel the trial or pay from now on",
+   "amount": 12.99,
+   "due": "2026-12-22",
+   "url": "https://mail.google.com/mail/u/0/#all/2",
+   "genuine": true
+  },
+  {
+   "subject": "",
+   "date": "@-90000",
+   "kind": "bill",
+   "amount": 84.2,
+   "due": "2026-12-28",
+   "url": "https://mail.google.com/mail/u/0/#all/3",
+   "genuine": true,
+   "from": "City Power",
+   "what": "December electricity bill"
+  },
+  {
+   "subject": "",
+   "date": "@-90000",
+   "kind": "appointment",
+   "amount": null,
+   "due": "2027-01-04",
+   "url": "https://mail.google.com/mail/u/0/#all/3",
+   "genuine": true,
+   "from": "Blue Air",
+   "what": "Flight from New York to Chicago"
+  }
+ ],
+ "parcels": [
+  {
+   "subject": "",
+   "date": "@-9000",
+   "kind": "delivery",
+   "amount": null,
+   "due": null,
+   "url": "https://mail.google.com/mail/u/0/#all/3",
+   "genuine": true,
+   "from": "Corner Market",
+   "what": "Parcel arrives today before 8 pm"
+  }
+ ],
+ "ads": {
+  "total": 591,
+  "senders": 108,
+  "can_stop": 402,
+  "rows": [
+   {
+    "from": "Phone Store",
+    "n": 41,
+    "opened": 0,
+    "url": "https://example.com/stop"
+   },
+   {
+    "from": "Ride App",
+    "n": 33,
+    "opened": 0,
+    "url": "https://example.com/stop"
+   },
+   {
+    "from": "Travel Deals",
+    "n": 28,
+    "opened": 0,
+    "url": "https://example.com/stop"
+   },
+   {
+    "from": "Job Board",
+    "n": 26,
+    "opened": 0,
+    "url": "https://example.com/stop"
+   },
+   {
+    "from": "Shoe Outlet",
+    "n": 19,
+    "opened": 0,
+    "url": "https://example.com/stop"
+   }
+  ]
+ },
+ "jobs_n": 2,
+ "security": [
+  {
+   "subject": "",
+   "date": "@-50000",
+   "kind": "security",
+   "amount": null,
+   "due": null,
+   "url": "https://mail.google.com/mail/u/0/#all/3",
+   "genuine": true,
+   "from": "Example Accounts",
+   "what": "New sign-in on a Windows computer"
+  }
+ ]
+}

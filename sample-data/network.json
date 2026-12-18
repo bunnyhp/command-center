@@ -1,0 +1,92 @@
+{
+ "ok": true,
+ "updated": "@-150",
+ "errors": [],
+ "dns": {
+  "queries": 48213,
+  "blocked": 11890,
+  "blocked_pct": 24.7,
+  "avg_ms": 3.8,
+  "top_blocked": [
+   {
+    "name": "ads.tracker.example",
+    "count": 1840
+   },
+   {
+    "name": "telemetry.vendor.example",
+    "count": 960
+   },
+   {
+    "name": "metrics.app.example",
+    "count": 710
+   }
+  ],
+  "top_clients": [
+   {
+    "name": "laptop-main",
+    "count": 14220
+   },
+   {
+    "name": "tv-livingroom",
+    "count": 6100
+   },
+   {
+    "name": "phone-main",
+    "count": 5200
+   }
+  ]
+ },
+ "kuma": {
+  "up": 7,
+  "total": 8,
+  "monitors": [
+   {
+    "name": "Docker LXC",
+    "up": true,
+    "uptime": 100
+   },
+   {
+    "name": "Proxmox",
+    "up": true,
+    "uptime": 100
+   },
+   {
+    "name": "Home Assistant",
+    "up": true,
+    "uptime": 99.9
+   },
+   {
+    "name": "Pi DNS",
+    "up": true,
+    "uptime": 100
+   },
+   {
+    "name": "Jellyfin",
+    "up": true,
+    "uptime": 99.7
+   },
+   {
+    "name": "ntfy",
+    "up": true,
+    "uptime": 100
+   },
+   {
+    "name": "Honeypot",
+    "up": true,
+    "uptime": 98.2
+   },
+   {
+    "name": "Backup push",
+    "up": false,
+    "uptime": 91.0
+   }
+  ]
+ },
+ "pi": {
+  "load1": 0.42,
+  "mem_pct": 31.5,
+  "temp_c": 47.2,
+  "disk_pct": 22.0,
+  "uptime_s": 864000
+ }
+}
